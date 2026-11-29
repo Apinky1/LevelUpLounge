@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Find Your Game | Level Up Lounge</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                LEVEL <span>UP</span> LOUNGE
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="esports101.html">Esports 101</a></li>
+                <li><a href="findyourgame.html">Find Your Game</a></li>
+                <li><a href="watchandchill.html">Watch & Chill</a></li>
+                <li><a href="playersandteams.html">Players & Teams</a></li>
+                <li><a href="communitycareers.html">Community & Careers</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <section class="game-hero">
+
+            <div class="game-hero-content">
+
+                <p class="eyebrow">Find Your Match</p>
+
+                <h1>
+                    Which esport fits
+                    <span>your vibe?</span>
+                </h1>
+
+                <p>
+                    You do not need to know every team, tournament, or gaming
+                    term to start enjoying esports. Answer a few questions
+                    about what you like, and Level Up Lounge will point you
+                    toward a game worth checking out.
+                </p>
+
+                <a href="#gameQuiz" class="btn btn-primary">
+                    Take the Quiz
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <section class="quiz-section" id="gameQuiz">
+
+            <div class="quiz-heading">
+
+                <p class="eyebrow">Quick Match Quiz</p>
+
+                <h2>Find an esport made for you.</h2>
+
+                <p>
+                    Choose one answer for each question. Your choices will
+                    help match you with an esports title based on pace,
+                    strategy, competition, and viewing style.
+                </p>
+
+            </div>
+
+
+            <div class="quiz-card">
+
+                <div class="quiz-question">
+
+                    <h3>1. What kind of action sounds the most exciting?</h3>
+
+                    <label>
+                        <input type="radio" name="question1" value="valorant">
+                        Fast rounds, precision, and tactical plays
+                    </label>
+
+                    <label>
+                        <input type="radio" name="question1" value="league">
+                        Strategy, teamwork, and big team fights
+                    </label>
+
+                    <label>
+                        <input type="radio" name="question1" value="rocket">
+                        Quick action that is easy to follow
+                    </label>
+
+                </div>
+
+
+                <div class="quiz-question">
+
+                    <h3>2. What matters most when you watch competition?</h3>
+
+                    <label>
+                        <input type="radio" name="question2" value="valorant">
+                        Clutch moments and individual skill
+                    </label>
+
+                    <label>
+                        <input type="radio" name="question2" value="league">
+                        Deep strategy and team coordination
+                    </label>
+
+                    <label>
+                        <input type="radio" name="question2" value="rocket">
+                        Constant movement and exciting highlights
+                    </label>
+
+                </div>
+
+
+                <div class="quiz-question">
+
+                    <h3>3. How complicated do you want the game to feel?</h3>
+
+                    <label>
+                        <input type="radio" name="question3" value="rocket">
+                        Keep it simple so I can understand it quickly
+                    </label>
+
+                    <label>
+                        <input type="radio" name="question3" value="valorant">
+                        Give me some strategy without overwhelming me
+                    </label>
+
+                    <label>
+                        <input type="radio" name="question3" value="league">
+                        I like learning deeper systems and strategies
+                    </label>
+
+                </div>
+
+
+                <div class="quiz-question">
+
+                    <h3>4. Pick your ideal esports viewing experience.</h3>
+
+                    <label>
+                        <input type="radio" name="question4" value="valorant">
+                        Intense rounds where one play can change everything
+                    </label>
+
+                    <label>
+                        <input type="radio" name="question4" value="league">
+                        Longer matches with strategy that builds over time
+                    </label>
+
+                    <label>
+                        <input type="radio" name="question4" value="rocket">
+                        Fast matches with nonstop action
+                    </label>
+
+                </div>
+
+
+                <button type="button"
+                        class="quiz-button"
+                        onclick="findGame();">
+                    Show My Match
+                </button>
+
+
+                <div class="quiz-result" id="quizResult">
+
+                    <p>
+                        Your recommendation will appear here.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="game-options">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">Meet The Matches</p>
+
+                <h2>Three very different ways to compete.</h2>
+
+                <p>
+                    Each game offers a different esports experience.
+                    Your quiz result gives you a starting point, but
+                    there is nothing wrong with exploring all three.
+                </p>
+
+            </div>
+
+
+            <div class="game-option-grid">
+
+                <div class="game-option-card">
+                    <a href="images/games/valorant.png">
+                       <img src="images/games/valorant.png"
+                            alt="VALORANT logo"
+                            class="game-image">
+                    </a>
+                    <span class="game-tag">Tactical Shooter</span>
+                    <h3>VALORANT</h3>
+                    <p>
+                        A team-based tactical shooter built around precise
+                        aim, unique character abilities, strategy, and
+                        high-pressure rounds.
+                    </p>
+                </div>
+
+                <div class="game-option-card featured-game">
+                   <a href="images/games/league.png">
+                      <img src="images/games/league.png"
+                           alt="League of Legends logo"
+                           class="game-image">
+                    </a>      
+                    <span class="game-tag">Strategy</span>
+                    <h3>League of Legends</h3>
+                    <p>
+                        A competitive strategy game where teams work together
+                        to control the map, win objectives, and outplay their
+                        opponents.
+                    </p>
+                </div>
+
+
+                <div class="game-option-card">
+                    <a href="images/games/rocketleague.jpg">
+                      <img src="images/games/rocketleague.jpg"
+                           alt="Rocket League esports event"
+                           class="game-image">
+                    </a>
+                    <span class="game-tag">Sports Action</span>
+                    <h3>Rocket League</h3>
+                    <p>
+                        Soccer meets rocket-powered cars in a fast,
+                        beginner-friendly esport filled with quick matches,
+                        aerial plays, and dramatic goals.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    LEVEL <span>UP</span> LOUNGE
+                </a>
+
+                <p>
+                    A social guide to esports for casual gamers,
+                    new fans, and the next generation of the community.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+                <a href="esports101.html">Esports 101</a>
+                <a href="findyourgame.html">Find Your Game</a>
+                <a href="watchandchill.html">Watch & Chill</a>
+                <a href="playersandteams.html">Players & Teams</a>
+                <a href="communitycareers.html">Community & Careers</a>
+            </div>
+
+        </div>
+
+        <p class="footer-credit">
+            CSC 3332 • Fundamentals of Internet Systems • Fall 2026
+        </p>
+
+    </footer>
+
+
+    <script src="js/findyourgame.js"></script>
+
+</body>
+
+</html>
