@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Community &amp; Careers | Level Up Lounge</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                LEVEL <span>UP</span> LOUNGE
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="esports101.html">Esports 101</a></li>
+                <li><a href="findyourgame.html">Find Your Game</a></li>
+                <li><a href="watchandchill.html">Watch &amp; Chill</a></li>
+                <li><a href="playersandteams.html">Players &amp; Teams</a></li>
+                <li><a href="communitycareers.html" aria-current="page">Community &amp; Careers</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Community &amp; <span>Careers</span></h1>
+                <p>
+                    Join a campus gaming club, help run a tournament, or try
+                    commentating a match. Esports brings together people who
+                    play, organize, create, and keep events running.
+                </p>
+            </div>
+        </section>
+
+        <section class="explore-section">
+            <div class="section-heading">
+                <h2>Find a Role That Fits You</h2>
+                <p>Try one of these roles at a campus club event or a small online tournament.</p>
+            </div>
+
+            <div class="explore-grid">
+                <article class="explore-card">
+                    <h3>Technology &amp; IT Support</h3>
+                    <p>
+                        Technical staff set up gaming stations, test network
+                        connections, and troubleshoot audio or equipment issues.
+                        Volunteer to run an equipment check before a campus match.
+                    </p>
+                </article>
+
+                <article class="explore-card">
+                    <h3>Broadcasting &amp; Content Creation</h3>
+                    <p>
+                        Casters explain the action live. Producers manage the
+                        stream, and editors turn match footage into highlights.
+                        Try recording commentary over a replay or editing a short clip.
+                    </p>
+                </article>
+
+                <article class="explore-card">
+                    <h3>Event Production</h3>
+                    <p>
+                        Event staff check in players, schedule matches, and
+                        update tournament brackets. Start by helping a club
+                        organize a small tournament from check-in to finals.
+                    </p>
+                </article>
+
+                <article class="explore-card">
+                    <h3>Coaching &amp; Analytics</h3>
+                    <p>
+                        Coaches plan practice and review replays. Analysts use
+                        match data to spot patterns. Pick one team, track how it
+                        responds after conceding a goal, and share what you notice.
+                    </p>
+                </article>
+
+                <article class="explore-card">
+                    <h3>Marketing &amp; Community</h3>
+                    <p>
+                        Marketing staff promote events, while community managers
+                        welcome new members and moderate chats. Try writing a
+                        club event announcement or helping run a watch party.
+                    </p>
+                </article>
+            </div>
+        </section>
+                <section class="explore-section">
+            <div class="section-heading">
+                <h2>Explore Your Esports Path</h2>
+                <p>Pick an interest to get a first activity to try.</p>
+            </div>
+
+            <form id="esports-path-form" class="explore-card">
+                <p>
+                    <label for="career-interest">Area of interest (required)</label><br>
+                    <select id="career-interest" required>
+                        <option value="">Choose an interest</option>
+                        <option value="technology">Technology &amp; IT Support</option>
+                        <option value="broadcasting">Broadcasting &amp; Content Creation</option>
+                        <option value="events">Event Production</option>
+                        <option value="coaching">Coaching &amp; Analytics</option>
+                        <option value="community">Marketing &amp; Community</option>
+                    </select>
+                </p>
+
+                <button id="career-submit" class="btn btn-primary" type="submit" disabled>
+                    Show My Next Step
+                </button>
+
+                <p id="career-result" role="status"></p>
+            </form>
+        </section>
+
+        <script src="js/communitycareers.js" defer></script>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    LEVEL <span>UP</span> LOUNGE
+                </a>
+                <p>
+                    A social guide to esports for casual gamers,
+                    new fans, and the next generation of the community.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <a href="esports101.html">Esports 101</a>
+                <a href="findyourgame.html">Find Your Game</a>
+                <a href="watchandchill.html">Watch &amp; Chill</a>
+                <a href="playersandteams.html">Players &amp; Teams</a>
+                <a href="communitycareers.html">Community &amp; Careers</a>
+            </div>
+        </div>
+
+        <p class="footer-credit">
+            CSC 3332 • Fundamentals of Internet Systems • Fall 2026
+        </p>
+    </footer>
+</body>
+</html>
