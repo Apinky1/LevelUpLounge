@@ -6,7 +6,7 @@
     <title>Community &amp; Careers | Level Up Lounge</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="community-careers-page">
     <header class="site-header">
         <nav class="navbar">
             <a href="index.html" class="logo">
@@ -88,31 +88,50 @@
                     </p>
                 </article>
             </div>
-        </section>
-                <section class="explore-section">
+                </section>
+
+        <section class="explore-section career-path-section">
             <div class="section-heading">
                 <h2>Explore Your Esports Path</h2>
                 <p>Pick an interest to get a first activity to try.</p>
             </div>
 
-            <form id="esports-path-form" class="explore-card">
+            <form id="esports-path-form" class="explore-card career-form">
+
                 <p>
-                    <label for="career-interest">Area of interest (required)</label><br>
+                    <label for="career-interest">
+                        Area of interest (required)
+                    </label>
+
                     <select id="career-interest" required>
                         <option value="">Choose an interest</option>
-                        <option value="technology">Technology &amp; IT Support</option>
-                        <option value="broadcasting">Broadcasting &amp; Content Creation</option>
-                        <option value="events">Event Production</option>
-                        <option value="coaching">Coaching &amp; Analytics</option>
-                        <option value="community">Marketing &amp; Community</option>
+                        <option value="technology">
+                            Technology &amp; IT Support
+                        </option>
+                        <option value="broadcasting">
+                            Broadcasting &amp; Content Creation
+                        </option>
+                        <option value="events">
+                            Event Production
+                        </option>
+                        <option value="coaching">
+                            Coaching &amp; Analytics
+                        </option>
+                        <option value="community">
+                            Marketing &amp; Community
+                        </option>
                     </select>
                 </p>
 
-                <button id="career-submit" class="btn btn-primary" type="submit" disabled>
+                <button
+                    id="career-submit"
+                    class="btn btn-primary"
+                    type="submit">
                     Show My Next Step
                 </button>
 
                 <p id="career-result" role="status"></p>
+
             </form>
         </section>
 

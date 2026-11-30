@@ -1165,3 +1165,326 @@ body {
     outline: 2px solid #63e6ff;
     outline-offset: 3px;
 }
+
+/* Community & Careers Page Polish */
+
+.community-careers-page .hero {
+    min-height: auto;
+    padding: 75px 30px 55px;
+}
+
+.community-careers-page .explore-section {
+    padding: 55px 30px 70px;
+}
+
+.community-careers-page .career-path-section {
+    padding-top: 10px;
+    padding-bottom: 90px;
+}
+
+.community-careers-page .career-path-section .section-heading {
+    margin-bottom: 28px;
+}
+
+
+/* Career Path Form */
+
+.community-careers-page .career-form {
+    min-height: 0;
+    padding: 32px;
+
+    gap: 20px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(123, 92, 255, 0.10),
+            rgba(56, 223, 255, 0.05)
+        );
+
+    border: 1px solid rgba(99, 230, 255, 0.20);
+}
+
+.community-careers-page .career-form p {
+    margin: 0;
+}
+
+.community-careers-page .career-form label {
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: #f5f7ff;
+    font-weight: bold;
+}
+
+
+/* Career Dropdown */
+
+.community-careers-page #career-interest {
+    width: 100%;
+    max-width: 520px;
+
+    padding: 14px 16px;
+
+    background: #111525;
+    color: #f5f7ff;
+
+    border: 1px solid rgba(99, 230, 255, 0.28);
+    border-radius: 10px;
+
+    font: inherit;
+    cursor: pointer;
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+}
+
+.community-careers-page #career-interest:hover,
+.community-careers-page #career-interest:focus {
+    border-color: #63e6ff;
+    background: #151a2a;
+
+    box-shadow:
+        0 0 0 3px rgba(99, 230, 255, 0.08);
+
+    outline: none;
+}
+
+.community-careers-page #career-interest option {
+    background: #111525;
+    color: #f5f7ff;
+}
+
+
+/* Career Button */
+
+.community-careers-page #career-submit {
+    align-self: flex-start;
+
+    min-width: 220px;
+
+    border: none;
+    cursor: pointer;
+}
+
+.community-careers-page #career-submit:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+
+/* Career Result */
+
+.community-careers-page #career-result:empty {
+    display: none;
+}
+
+.community-careers-page #career-result:not(:empty) {
+    display: block;
+
+    max-width: 780px;
+
+    padding: 16px 18px;
+    margin: 0;
+
+    color: #d9dded;
+
+    background: rgba(99, 230, 255, 0.06);
+
+    border: 1px solid rgba(99, 230, 255, 0.20);
+    border-left: 4px solid #63e6ff;
+    border-radius: 10px;
+}
+
+.community-careers-page #career-result:not(:empty)::before {
+    content: "YOUR NEXT STEP";
+
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #63e6ff;
+
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+
+/* Community & Careers Mobile */
+
+@media (max-width: 600px) {
+
+    .community-careers-page .career-form {
+        padding: 24px;
+    }
+
+    .community-careers-page #career-interest,
+    .community-careers-page #career-submit {
+        width: 100%;
+        max-width: none;
+    }
+}
+
+/* Reduce Hero Spacing on Interior Pages */
+
+.players-teams-page .hero,
+.community-careers-page .hero {
+    min-height: auto;
+    padding: 65px 30px 45px;
+}
+
+.players-teams-page .explore-section,
+.community-careers-page .explore-section {
+    padding-top: 35px;
+}
+
+/* Players & Teams Rotation Polish */
+
+.players-teams-page .explore-card figure {
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.players-teams-page .explore-card figure img {
+    display: block;
+
+    width: 100%;
+    max-width: 520px;
+    height: 230px;
+
+    object-fit: contain;
+
+    padding: 18px;
+
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+
+    margin-bottom: 22px;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.players-teams-page .explore-card figure img:hover {
+    transform: scale(1.02);
+
+    border-color: rgba(99, 230, 255, 0.40);
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.20),
+        0 0 20px rgba(99, 230, 255, 0.08);
+}
+
+.players-teams-page .explore-card figcaption {
+    max-width: 760px;
+
+    color: #d9dded;
+
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.players-teams-page .explore-card {
+    min-height: 0;
+}
+
+.players-teams-page .explore-card + button,
+.players-teams-page button {
+    margin-top: 18px;
+}
+
+/* Esports 101 Final Polish */
+
+.esports101-page .hero {
+    min-height: auto;
+    padding: 65px 30px 45px;
+}
+
+.esports101-page .explore-section {
+    padding-top: 35px;
+    padding-bottom: 65px;
+}
+
+
+/* Esports 101 Image */
+
+.esports101-page figure {
+    margin-top: 28px;
+    margin-bottom: 35px;
+}
+
+.esports101-page figure img {
+    display: block;
+
+    width: 100%;
+    max-width: 660px;
+    height: auto;
+
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+
+    box-shadow:
+        0 18px 45px rgba(0, 0, 0, 0.20);
+}
+
+.esports101-page figcaption {
+    max-width: 460px;
+
+    margin-top: 10px;
+
+    color: #aeb5ca;
+    font-size: 0.95rem;
+}
+
+
+/* Beginner Glossary */
+
+.esports101-page .explore-card {
+    min-height: 0;
+}
+
+.esports101-page details {
+    max-width: 760px;
+
+    padding: 14px 0;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.esports101-page details:last-child {
+    border-bottom: none;
+}
+
+.esports101-page summary {
+    color: #f5f7ff;
+
+    font-weight: bold;
+    font-size: 1rem;
+
+    cursor: pointer;
+
+    transition: color 0.3s ease;
+}
+
+.esports101-page summary:hover {
+    color: #63e6ff;
+}
+
+.esports101-page details p {
+    margin-top: 10px;
+    margin-bottom: 0;
+
+    color: #aeb5ca;
+}
