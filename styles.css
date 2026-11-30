@@ -1153,3 +1153,15 @@ body {
         font-size: 0.9rem;
     }
 }
+
+.players-teams-page .explore-card figure img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.players-teams-page .explore-card figure a:hover img,
+.players-teams-page .explore-card figure a:focus-visible img {
+    outline: 2px solid #63e6ff;
+    outline-offset: 3px;
+}
